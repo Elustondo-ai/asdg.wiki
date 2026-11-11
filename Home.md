@@ -2,41 +2,23 @@
 
 **Human-directed, agent-augmented software engineering.**
 
-ASDG is an open-source methodology for organizing AI-assisted software development through specialized agents, structured knowledge, explicit responsibilities, and human governance.
-
-Its goal is not simply to generate code faster. It is to help engineers build, understand, validate, and evolve software systems reliably with AI.
-
-## Core Principles
-
-- **Spec-Driven:** Explicit specifications connect human intent with AI execution.
-- **Knowledge-Centric:** Structured knowledge preserves context, decisions, and rationale.
-- **Iterative:** Development progresses through controlled feedback, validation, and refinement.
-- **AI-Assisted:** AI agents extend engineering capabilities while humans retain responsibility and authority.
-
-## How ASDG Works
-
-ASDG organizes software development around twelve lifecycle specialists, coordinated through Governance 00.
-
-Each specialist has defined responsibilities, inputs, deliverables, and boundaries.
-
-The methodology combines probabilistic AI reasoning with deterministic engineering practices such as scripts, validation, testing, and explicit approval gates.
+ASDG gives a team using coding agents a way to answer three questions about a change. What did we intend? What evidence do we have that it works? Who can authorize the next step? The team keeps specifications, decisions and test evidence in its own project, where another engineer can inspect them after the conversation ends.
 
 ## Explore ASDG
 
-- [[Architecture & Principles](https://github.com/Elustondo-ai/asdg/wiki/Architecture-and-Principles)](Architecture-and-Principles) — The methodology and its engineering philosophy.
-- [[Presentations](https://github.com/Elustondo-ai/asdg/wiki/Presentations)](Presentations) — Technical presentations, narrated videos, and learning material.
-- [[Source Repository](https://github.com/Elustondo-ai/asdg)](https://github.com/Elustondo-ai/asdg) — Implementation, agent definitions, skills, and tests.
-- [[Installation Guide](https://github.com/Elustondo-ai/asdg/blob/main/docs/installation.md)](https://github.com/Elustondo-ai/asdg/blob/main/docs/installation.md) — Instructions for adopting ASDG in a software project.
+| If you want to… | Start here |
+| --- | --- |
+| Understand the four pillars and how Governance 00 works with twelve lifecycle specialists | [Architecture and Principles](https://github.com/Elustondo-ai/asdg/wiki/Architecture-and-Principles) |
+| Evaluate ASDG for an existing Git project | [Getting Started](https://github.com/Elustondo-ai/asdg/wiki/Getting-Started) · [Canonical installation guide](https://github.com/Elustondo-ai/asdg/blob/main/docs/installation.md) |
+| See how people, specialist agents and project context fit together | [Presentations](https://github.com/Elustondo-ai/asdg/wiki/Presentations) |
+| Review or contribute a change to the methodology | [Source repository](https://github.com/Elustondo-ai/asdg) · [Maintainer review process](https://github.com/Elustondo-ai/asdg/blob/main/docs/review-loop.md) |
 
-## Project Status
+## How to read this Wiki
 
-ASDG is evolving through practical implementation, testing, and engineering review. Experimental capabilities and proposed designs should not be confused with verified or approved functionality.
+The four pillars are **spec-driven**, **knowledge-centric**, **iterative** and **AI-assisted** engineering. A specialist can interpret an ambiguous requirement. A script can check whether a proposed edit fits a recorded sprint. The human directing the project decides whether the work should proceed.
 
-The repository is the authoritative source for operational definitions and installation procedures.
+This Wiki explains the approach. The [canonical ASDG repository](https://github.com/Elustondo-ai/asdg) defines the operational rules, skills, contracts and checks. Its current distribution is a pilot. Consult the source revision used by your project when making an implementation or approval decision.
 
 ---
 
-**Developed by Elustondo.ai**  
-Pablo Miguel Elustondo
-
-[[GitHub Repository](https://github.com/Elustondo-ai/asdg)](https://github.com/Elustondo-ai/asdg)
+Developed by **Elustondo.ai** · Pablo Miguel Elustondo
