@@ -9,6 +9,7 @@ ASDG gives a team using coding agents a way to answer three questions about a ch
 | If you want to… | Start here |
 | --- | --- |
 | Understand the four pillars and how Governance 00 works with twelve lifecycle specialists | [Architecture and Principles](https://github.com/Elustondo-ai/asdg/wiki/Architecture-and-Principles) |
+| See which coding agents work today and how planning, automation and deployment could fit together | [Technology Strategy](https://github.com/Elustondo-ai/asdg/wiki/Technology-Strategy) |
 | Evaluate ASDG for an existing Git project | [Getting Started](https://github.com/Elustondo-ai/asdg/wiki/Getting-Started) · [Canonical installation guide](https://github.com/Elustondo-ai/asdg/blob/main/docs/installation.md) |
 | See how people, specialist agents and project context fit together | [Presentations](https://github.com/Elustondo-ai/asdg/wiki/Presentations) |
 | Review or contribute a change to the methodology | [Source repository](https://github.com/Elustondo-ai/asdg) · [Maintainer review process](https://github.com/Elustondo-ai/asdg/blob/main/docs/review-loop.md) |
